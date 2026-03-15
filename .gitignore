@@ -1,0 +1,20 @@
+# logs
+*.log
+
+# python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# frontend
+node_modules/
+.next/
+
+# build
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
